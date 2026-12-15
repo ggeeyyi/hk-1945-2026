@@ -1,0 +1,18 @@
+# Prepared data, renders and local environments are not part of this repository.
+/data/
+/frames/
+/film/
+/film.blend
+/timeline.csv
+/logs/
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.npy
+*.npz
+*.parquet
+*.wkb
+/assets/city/surface-*.png
+/stage2/audit/type/
+/stage3/streets/blocks.png
